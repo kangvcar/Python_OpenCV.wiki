@@ -1,16 +1,16 @@
-## 💫基于Python OpenCV的图像算法研究
+## 基于Python OpenCV的图像算法研究
 
 本项目旨在帮助您深入了解图像处理的各种算法，并使用 Python OpenCV 库实现这些算法。
 
 您可以在 main.py 文件中找到 60 多种图像处理算法的详细说明，并且各个函数功能高度解耦，可以单独运行。
 
-## 🚀研究背景
+## 研究背景
 
 图像处理是计算机视觉和图像识别领域中非常重要的研究方向。随着深度学习算法的发展，图像处理技术在很多领域得到了广泛的应用，Python OpenCV 是一个开源的图像处理库，提供了大量的图像处理算法，是图像处理领域中的重要工具。
 
 本项目旨在利用 Python OpenCV 库，研究多种图像处理算法的原理和实现方法，并实现了一个图像处理工具集。通过对图像处理算法的研究，不仅提高了我们的技术水平，也为以后的图像处理项目提供了重要的基础。
 
-## ⚓️实验环境
+## 实验环境
 
 - Python 3.7
 - OpenCV 4.4.0
@@ -124,14 +124,14 @@ root.mainloop()
 
 ⚡ [main.py](https://github.com/kangvcar/kkimage/blob/master/main.py) 文件中项目中的各个功能模块包含详细的说明，各个函数功能高度解耦可独立运行，获取[完整版](https://mbd.pub/o/bread/YZqcm51r)60+种图像处理算法。
 
-## 😘基础版
+## 基础版
 
 [下载基础版](https://github.com/kangvcar/kkimage/releases/download/v1.2.0/kkapp-base.exe)
 
 - 每次支持处理一个图像
 - 支持的4种算法包括：平移变换、尺度变换、旋转变换、仿射变换
 
-## 🥰完整版
+## 完整版
 
 [获取完整版](https://mbd.pub/o/bread/YZqcm51r)后可获得如下服务：
 
@@ -144,10 +144,10 @@ root.mainloop()
 
 ![gui](https://github.com/kangvcar/kkimage/blob/master/pics/app.gif?raw=true)
 
-## :star2:实验结果
+## 实验结果
 
 实验成果将会存放在该项目的**result**文件夹下，包括处理后图像的展示等。
 
-## :clap:总结
+## 总结
 
 在本项目中，我们使用Python OpenCV库，研究了多种图像处理算法，并实现了这些算法，得到了实验结果。本项目的实验结果可以作为未来研究的参考，并且可以用于更多的图像处理相关的研究
